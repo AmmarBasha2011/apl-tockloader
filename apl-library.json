@@ -1,0 +1,20 @@
+{
+  "name": "tockloader",
+  "package": "tockloader",
+  "version": "1.0.0",
+  "title": "مكتبة tockloader — مكتبة tockloader للغة APL للغة APL",
+  "description": "مكتبة tockloader للغة APL. كلمات عربية للغة APL تلف حزمة tockloader.",
+  "entry": "tockloader_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tockloader"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tockloader"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tockloader"
+}
